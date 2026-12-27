@@ -23,4 +23,3 @@ Or restore the full global skill set (including third-party packs):
 ### Third-party skills tracked in `install.sh`
 
 - `backnotprop/pstack`
-- `anthropics/skills` (`skill-creator`)
